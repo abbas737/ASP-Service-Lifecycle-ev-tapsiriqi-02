@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ASP.NET 02 Transient")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+948a77720d63044dc39f8e0deb950a29288e8798")]
 [assembly: System.Reflection.AssemblyProductAttribute("ASP.NET 02 Transient")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ASP.NET 02 Transient")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
